@@ -1,0 +1,34 @@
+# 象寄（xiangji）— crow-translate 收编版
+
+> 象寄 — 收编存档与社区延续版 of crow-translate/crow-translate (A simple and lightweight translator that allows you to translate and speak text )
+
+## About
+
+- Upstream project: https://github.com/crow-translate/crow-translate
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: GPL-3.0 (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- cmake/
+- data/
+- docs/
+- src/
+
+## Key files
+- .clang-format
+- .clang-format-ignore
+- .clang-tidy
+- .gitignore
+- .gitmodules
+- ACKNOWLEDGMENTS.md
+- CMakeLists.txt
+- COPYING
+- NOTICE
+- README.md
